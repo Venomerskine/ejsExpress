@@ -20,6 +20,10 @@ app.get("/", (req, res) => {
   res.render("index", { links: links, users: users });
 });
 
+app.get("/about", (req, res) => {
+  res.render("aboutPage", {links:links})
+})
+
 
 app.listen(3000, () => {
     console.log("Server running at http://localhost:3000")
